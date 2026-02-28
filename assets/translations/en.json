@@ -1,0 +1,103 @@
+{
+    "app": {
+        "app_name": "Alerts",
+        "subtitle": "Air Alert System",
+        "description": "Instant air raid alerts in real time. Stay safe — stay informed.",
+        "footer": "Glory to Ukraine 🇺🇦"
+    },
+    "nav": {
+        "alerts": "Alerts",
+        "news": "News",
+        "settings": "Settings",
+        "map": "Map"
+    },
+    "auth": {
+        "login": "Sign In",
+        "register": "Sign Up",
+        "login_title": "Sign In",
+        "login_subtitle": "Welcome back",
+        "email_label": "Email",
+        "email_hint": "your@email.com",
+        "password_label": "Password",
+        "password_hint": "••••••••",
+        "password_hint_register": "Minimum 8 characters",
+        "forgot_password": "Forgot password?",
+        "login_button": "Sign In",
+        "or": "or",
+        "no_account": "Don't have an account? ",
+        "register_link": "Sign Up",
+        "register_title": "Registration",
+        "register_subtitle": "Create an account for protection",
+        "confirm_password_label": "Confirm password",
+        "confirm_password_hint": "Repeat password",
+        "password_info": "Password must contain at least 8 characters",
+        "register_button": "Sign Up",
+        "have_account": "Already have an account? ",
+        "login_link": "Sign In",
+        "terms": "By registering, you agree to the terms of use",
+        "reset_password_title": "Reset Password",
+        "reset_password_subtitle": "Enter your email to receive reset instructions",
+        "reset_password_button": "Send Reset Link",
+        "reset_password_back_to_login": "Remember your password?"
+    },
+    "news": {
+        "top_news": "Top News",
+        "loading_news": "Loading news..",
+        "failed_to_load_news": "Failed to load news",
+        "no_internet": "Please check your internet connection and try again",
+        "retry": "Retry",
+        "no_news_available": "No news available",
+        "read_more": "Read More"
+    },
+    "map": {
+        "title": "DeepStateMAP",
+        "loading": "Loading map...",
+        "error": "Failed to load the map",
+        "refresh": "Refresh"
+    },
+    "settings": {
+        "language": "Language",
+        "lang_subtitle": "Select your preferred language",
+        "logout": "Logout"
+    },
+    "localization": {
+        "english": "English",
+        "polish": "Polski",
+        "ukrainian": "Українська"
+    },
+    "alerts": {
+        "status_of_regions": "Status of regions",
+        "air_alarm": "AIR ALARM",
+        "partial_anxiety": "PARTIAL ANXIETY",
+        "reflection_of_alarm": "REFLECTION OF ALARM"
+    },
+    "regions": {
+        "crimea": "AR Crimea",
+        "volyn": "Volyn region",
+        "vinnytsia": "Vinnytsia region",
+        "dnipro": "Dnipropetrovsk region",
+        "donetsk": "Donetsk region",
+        "zhytomyr": "Zhytomyr region",
+        "zakarpattia": "Zakarpattia region",
+        "zaporizhzhia": "Zaporizhzhia region",
+        "ivano_frankivsk": "Ivano-Frankivsk region",
+        "kyiv_city": "Kyiv city",
+        "kyiv": "Kyiv region",
+        "kirovohrad": "Kirovohrad region",
+        "luhansk": "Luhansk region",
+        "lviv": "Lviv region",
+        "mykolaiv": "Mykolaiv region",
+        "odesa": "Odesa region",
+        "poltava": "Poltava region",
+        "rivne": "Rivne region",
+        "sevastopol_city": "Sevastopol city",
+        "sumy": "Sumy region",
+        "ternopil": "Ternopil region",
+        "kharkiv": "Kharkiv region",
+        "kherson": "Kherson region",
+        "khmelnytskyi": "Khmelnytskyi region",
+        "cherkasy": "Cherkasy region",
+        "chernivtsi": "Chernivtsi region",
+        "chernihiv": "Chernihiv region"
+    }
+}

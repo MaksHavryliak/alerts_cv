@@ -1,0 +1,103 @@
+{
+    "app": {
+        "app_name": "Alerts",
+        "subtitle": "Alert Powietrzny",
+        "description": "Natychmiastowe powiadomienia o alarmach lotniczych w czasie rzeczywistym. Bądź bezpieczny — bądź poinformowany.",
+        "footer": "Chwała Ukrainie 🇺🇦"
+    },
+    "nav": {
+        "alerts": "Alerty",
+        "news": "Aktualności",
+        "settings": "Ustawienia",
+        "map": "Mapa"
+    },
+    "auth": {
+        "login": "Zaloguj się",
+        "register": "Zarejestruj się",
+        "login_title": "Logowanie",
+        "login_subtitle": "Miło cię znowu widzieć",
+        "email_label": "Email",
+        "email_hint": "your@email.com",
+        "password_label": "Hasło",
+        "password_hint": "••••••••",
+        "password_hint_register": "Minimum 8 znaków",
+        "forgot_password": "Zapomniałeś hasła?",
+        "login_button": "Zaloguj się",
+        "or": "lub",
+        "no_account": "Nie masz konta? ",
+        "register_link": "Zarejestruj się",
+        "register_title": "Rejestracja",
+        "register_subtitle": "Utwórz konto dla bezpieczeństwa",
+        "confirm_password_label": "Potwierdź hasło",
+        "confirm_password_hint": "Powtórz hasło",
+        "password_info": "Hasło musi zawierać co najmniej 8 znaków",
+        "register_button": "Zarejestruj się",
+        "have_account": "Masz już konto? ",
+        "login_link": "Zaloguj się",
+        "terms": "Rejestrując się, zgadzasz się z warunkami użytkowania",
+        "reset_password_title": "Resetowanie hasła",
+        "reset_password_subtitle": "Wprowadź swój email, aby otrzymać instrukcje resetowania",
+        "reset_password_button": "Wyślij link resetujący",
+        "reset_password_back_to_login": "Pamiętasz hasło?"
+    },
+    "news": {
+        "top_news": "Najważniejsze wiadomości",
+        "loading_news": "Ładowanie wiadomości..",
+        "failed_to_load_news": "Nie udało się załadować wiadomości",
+        "no_internet": "Sprawdź swoje połączenie internetowe i spróbuj ponownie",
+        "retry": "Spróbować ponownie",
+        "no_news_available": "Brak dostępnych wiadomości",
+        "read_more": "Przeczytaj więcej"
+    },
+    "map": {
+        "title": "DeepStateMAP",
+        "loading": "Ładowanie mapy...",
+        "error": "Nie udało się załadować mapy",
+        "retry": "Odśwież"
+    },
+    "settings": {
+        "language": "Język",
+        "lang_subtitle": "Wybierz preferowany język",
+        "logout": "Wyloguj się"
+    },
+    "localization": {
+        "english": "English",
+        "polish": "Polski",
+        "ukrainian": "Українська"
+    },
+    "alerts": {
+        "status_of_regions": "Stan regionów",
+        "air_alarm": "ALARM POWIETRZNY",
+        "partial_anxiety": "CZĘŚCIOWY NIEPOKÓJ",
+        "reflection_of_alarm": "ODBICIE ALARMU"
+    },
+    "regions": {
+        "crimea": "AR Krym",
+        "volyn": "Obwód Wołyński",
+        "vinnytsia": "Obwód Winnicki",
+        "dnipro": "Obwód Dniepropietrowski",
+        "donetsk": "Obwód Doniecki",
+        "zhytomyr": "Obwód Żytomierski",
+        "zakarpattia": "Obwód Zakarpacki",
+        "zaporizhzhia": "Obwód Zaporoski",
+        "ivano_frankivsk": "Obwód Iwanofrankiwski",
+        "kyiv_city": "m. Kijów",
+        "kyiv": "Obwód Kijowski",
+        "kirovohrad": "Obwód Kirowohradzki",
+        "luhansk": "Obwód Luhanski",
+        "lviv": "Obwód Lwowski",
+        "mykolaiv": "Obwód Mikołajowski",
+        "odesa": "Obwód Odeski",
+        "poltava": "Obwód Połtawski",
+        "rivne": "Obwód Rówieński",
+        "sevastopol_city": "m. Sewastopol",
+        "sumy": "Obwód Sumski",
+        "ternopil": "Obwód Tarnopolski",
+        "kharkiv": "Obwód Charkowski",
+        "kherson": "Obwód Chersoński",
+        "khmelnytskyi": "Obwód Chmielnicki",
+        "cherkasy": "Obwód Czerkaski",
+        "chernivtsi": "Obwód Czerniowiecki",
+        "chernihiv": "Obwód Czernihowski"
+    }
+}

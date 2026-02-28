@@ -1,0 +1,103 @@
+{
+    "app": {
+        "app_name": "Alerts",
+        "subtitle": "Повітряна тривога",
+        "description": "Миттєві сповіщення про повітряні тривоги в реальному часі. Будьте в безпеці — будьте поінформовані.",
+        "footer": "Слава Україні 🇺🇦"
+    },
+    "nav": {
+        "alerts": "Тривога",
+        "news": "Новини",
+        "settings": "Налаштування",
+        "map": "Карта"
+    },
+    "auth": {
+        "login": "Увійти",
+        "register": "Зареєструватись",
+        "login_title": "Вхід",
+        "login_subtitle": "Раді бачити вас знову",
+        "email_label": "Email",
+        "email_hint": "your@email.com",
+        "password_label": "Пароль",
+        "password_hint": "••••••••",
+        "password_hint_register": "Мінімум 8 символів",
+        "forgot_password": "Забули пароль?",
+        "login_button": "Увійти",
+        "or": "або",
+        "no_account": "Немає акаунту? ",
+        "register_link": "Зареєструватись",
+        "register_title": "Реєстрація",
+        "register_subtitle": "Створіть акаунт для захисту",
+        "confirm_password_label": "Підтвердіть пароль",
+        "confirm_password_hint": "Повторіть пароль",
+        "password_info": "Пароль має містити мінімум 8 символів",
+        "register_button": "Зареєструватись",
+        "have_account": "Вже є акаунт? ",
+        "login_link": "Увійти",
+        "terms": "Реєструючись, ви погоджуєтесь з умовами використання",
+        "reset_password_title": "Відновлення паролю",
+        "reset_password_subtitle": "Введіть email, і ми надішлемо посилання для скидання",
+        "reset_password_button": "Надіслати посилання",
+        "reset_password_back_to_login": "Пам'ятаєте пароль?"
+    },
+    "news": {
+        "top_news": "Головні новини",
+        "loading_news": "Завантаження новин..",
+        "failed_to_load_news": "Не вдалося завантажити новини",
+        "no_internet": "Перевірте підключення до Інтернету та повторіть спробу",
+        "retry": "Повторіть спробу",
+        "no_news_available": "Немає новин",
+        "read_more": "Детальніше"
+    },
+    "map": {
+        "title": "DeepStateMAP",
+        "loading": "Завантаження карти...",
+        "error": "Не вдалося загрузити карту",
+        "retry": "Обновити"
+    },
+    "settings": {
+        "language": "Мова",
+        "lang_subtitle": "Виберіть потрібну мову",
+        "logout": "Вийти"
+    },
+    "localization": {
+        "english": "English",
+        "polish": "Polski",
+        "ukrainian": "Українська"
+    },
+    "alerts": {
+        "status_of_regions": "Статус областей",
+        "air_alarm": "ПОВІТРЯНА ТРИВОГА",
+        "partial_anxiety": "ЧАСТКОВА ТРИВОГА",
+        "reflection_of_alarm": "ВІДБІЙ ТРИВОГИ"
+    },
+    "regions": {
+        "crimea": "АР Крим",
+        "volyn": "Волинська",
+        "vinnytsia": "Вінницька",
+        "dnipro": "Дніпропетровська",
+        "donetsk": "Донецька",
+        "zhytomyr": "Житомирська",
+        "zakarpattia": "Закарпатська",
+        "zaporizhzhia": "Запорізька",
+        "ivano_frankivsk": "Івано-Франківська",
+        "kyiv_city": "м. Київ",
+        "kyiv": "Київська",
+        "kirovohrad": "Кіровоградська",
+        "luhansk": "Луганська",
+        "lviv": "Львівська",
+        "mykolaiv": "Миколаївська",
+        "odesa": "Одеська",
+        "poltava": "Полтавська",
+        "rivne": "Рівненська",
+        "sevastopol_city": "м. Севастополь",
+        "sumy": "Сумська",
+        "ternopil": "Тернопільська",
+        "kharkiv": "Харківська",
+        "kherson": "Херсонська",
+        "khmelnytskyi": "Хмельницька",
+        "cherkasy": "Черкаська",
+        "chernivtsi": "Чернівецька",
+        "chernihiv": "Чернігівська"
+    }
+}
