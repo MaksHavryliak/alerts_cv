@@ -1,5 +1,6 @@
 import 'package:alerts_cv/core/theme/app_colors.dart';
 import 'package:flutter/material.dart';
+
 class LogoBadge extends StatefulWidget {
   const LogoBadge({super.key});
 
@@ -21,13 +22,15 @@ class _LogoBadgeState extends State<LogoBadge>
       duration: const Duration(milliseconds: 1500),
     )..repeat(reverse: true);
 
-    _scaleAnim = Tween<double>(begin: 0.95, end: 1.05).animate(
-      CurvedAnimation(parent: _controller, curve: Curves.easeInOut),
-    );
+    _scaleAnim = Tween<double>(
+      begin: 0.95,
+      end: 1.05,
+    ).animate(CurvedAnimation(parent: _controller, curve: Curves.easeInOut));
 
-    _opacityAnim = Tween<double>(begin: 0.6, end: 1.0).animate(
-      CurvedAnimation(parent: _controller, curve: Curves.easeInOut),
-    );
+    _opacityAnim = Tween<double>(
+      begin: 0.6,
+      end: 1.0,
+    ).animate(CurvedAnimation(parent: _controller, curve: Curves.easeInOut));
   }
 
   @override
@@ -44,7 +47,6 @@ class _LogoBadgeState extends State<LogoBadge>
         return Stack(
           alignment: Alignment.center,
           children: [
-            // Outer glow ring
             Transform.scale(
               scale: _scaleAnim.value,
               child: Opacity(
@@ -59,7 +61,6 @@ class _LogoBadgeState extends State<LogoBadge>
                 ),
               ),
             ),
-            // Inner ring
             Transform.scale(
               scale: _scaleAnim.value * 0.97,
               child: Container(
@@ -71,10 +72,9 @@ class _LogoBadgeState extends State<LogoBadge>
                 ),
               ),
             ),
-            // Icon container
             Transform.scale(
               scale: 1.0 + (_scaleAnim.value - 1.0) * 0.3,
-              child: Container( 
+              child: Container(
                 width: 76,
                 height: 76,
                 decoration: BoxDecoration(

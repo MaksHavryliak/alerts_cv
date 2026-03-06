@@ -193,7 +193,6 @@ class _RegisterScreenState extends State<RegisterScreen> {
 
                       const SizedBox(height: 24),
 
-                      // Divider
                       Row(
                         children: [
                           const Expanded(
@@ -223,8 +222,6 @@ class _RegisterScreenState extends State<RegisterScreen> {
                       ),
 
                       const SizedBox(height: 24),
-
-                      // Login link
                       Center(
                         child: TextButton(
                           onPressed: () => context.goNamed(ScreenNames.login),

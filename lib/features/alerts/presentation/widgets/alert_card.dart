@@ -15,7 +15,6 @@ class AlertCard extends StatelessWidget {
     final bool isDanger = alert.isDanger;
     final bool isPartial = alert.status == AlertStatus.partial;
 
-    // Кольорова схема
     final Color bgColor = isDanger
         ? (isPartial ? AppColors.warningSurface : AppColors.dangerSurface)
         : AppColors.safeSurface;
@@ -55,7 +54,6 @@ class AlertCard extends StatelessWidget {
         padding: const EdgeInsets.all(16),
         child: Row(
           children: [
-            // Іконка
             Container(
               padding: const EdgeInsets.all(14),
               decoration: BoxDecoration(
@@ -73,7 +71,6 @@ class AlertCard extends StatelessWidget {
               ),
             ),
             const SizedBox(width: 16),
-            // Текстова інформація
             Expanded(
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
@@ -114,7 +111,6 @@ class AlertCard extends StatelessWidget {
                 ],
               ),
             ),
-            // Індикатор статусу
             if (isDanger)
               Container(
                 padding: const EdgeInsets.all(8),
@@ -122,11 +118,7 @@ class AlertCard extends StatelessWidget {
                   color: iconColor.withValues(alpha: 0.15),
                   shape: BoxShape.circle,
                 ),
-                child: Icon(
-                  Icons.circle,
-                  color: iconColor,
-                  size: 14,
-                ),
+                child: Icon(Icons.circle, color: iconColor, size: 14),
               ),
           ],
         ),

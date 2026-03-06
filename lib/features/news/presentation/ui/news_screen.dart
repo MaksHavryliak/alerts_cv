@@ -124,8 +124,6 @@ class _NewsListView extends StatelessWidget {
   }
 }
 
-// ─── Card ─────────────────────────────────────────────────────────────────────
-
 class _NewsCard extends StatelessWidget {
   const _NewsCard({required this.article});
 

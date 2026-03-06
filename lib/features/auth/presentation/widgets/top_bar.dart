@@ -10,7 +10,6 @@ class TopBar extends StatelessWidget {
     return Row(
       mainAxisAlignment: MainAxisAlignment.spaceBetween,
       children: [
-        // Back icon button
         Container(
           width: 44,
           height: 44,

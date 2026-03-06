@@ -16,8 +16,7 @@ import 'package:alerts_cv/features/news/data/data_source/top_news_data_source.da
 import 'package:alerts_cv/features/news/data/repository/news_repository.dart';
 import 'package:alerts_cv/features/news/presentation/cubit/news_cubit.dart';
 import 'package:get_it/get_it.dart';
-import 'package:dio/dio.dart'; // Не забудь імпорт!
-// Імпорти твоїх класів Alerts...
+import 'package:dio/dio.dart';
 
 final sl = GetIt.instance;
 
@@ -39,6 +38,7 @@ void _registerExternalDependencies() {
     instanceName: 'newsDio',
   );
 }
+
 void _registerServices() {
   sl.registerLazySingleton<AuthService>(() => AuthService());
   sl.registerLazySingleton<AlertsRemoteDataSource>(
@@ -48,11 +48,13 @@ void _registerServices() {
     () => NewsApiDio(dio: sl<Dio>(instanceName: 'newsDio')),
   );
 }
+
 void _registerDataSources() {
   sl.registerLazySingleton<TopNewsDataSource>(
     () => TopNewsDataSource(newsApi: sl<NewsApiBase>()),
   );
 }
+
 void _registerRepositories() {
   sl.registerLazySingleton<AuthRepository>(
     () => AuthRepositoryImpl(authService: sl<AuthService>()),
@@ -63,15 +65,14 @@ void _registerRepositories() {
   sl.registerLazySingleton<ArticleRepository>(
     () => ArticleRepository(dataSource: sl<TopNewsDataSource>()),
   );
-  sl.registerLazySingleton<MapRepository>(
-    () => MapRepositoryImpl(),
-  );
+  sl.registerLazySingleton<MapRepository>(() => MapRepositoryImpl());
 }
+
 void _registerBlocs() {
   sl.registerFactory<AuthBloc>(
     () => AuthBloc(authRepository: sl<AuthRepository>()),
   );
-  sl.registerFactory<AlertsBloc>(       
+  sl.registerFactory<AlertsBloc>(
     () => AlertsBloc(repository: sl<AlertsRepository>()),
   );
   sl.registerFactory<NewsCubit>(

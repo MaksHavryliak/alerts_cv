@@ -16,6 +16,7 @@ class SettingsScreen extends StatelessWidget {
     logaut() {
       context.read<AuthBloc>().add(AuthSignedOut());
     }
+
     return Scaffold(
       appBar: AppBar(
         title: Text(
@@ -35,7 +36,7 @@ class SettingsScreen extends StatelessWidget {
             subtitle: LocaleKeys.settings_lang_subtitle.tr(),
             onTap: () => context.goNamed(ScreenNames.language),
             icon: Icons.arrow_forward_ios,
-            iconBackgroundColor: AppColors.surface,  // ✅ нова назва параметру
+            iconBackgroundColor: AppColors.surface,
           ),
           const SizedBox(height: 16),
           FeatureCard(

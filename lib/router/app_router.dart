@@ -37,7 +37,6 @@ GoRouter createRouter(AuthBloc authBloc) => GoRouter(
     return null;
   },
   routes: [
-    // ─── Auth flow ────────────────────────────────────────────────────────
     GoRoute(
       path: '/welcome',
       name: ScreenNames.welcome,

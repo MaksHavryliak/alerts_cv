@@ -80,7 +80,7 @@ Future<void> _changeLanguage(String languageCode) async {
                 final isSelected = _selectedLanguage == lang.code;
 
                 return FeatureCard(
-                  title: '${lang.flag}  ${_labelFor(lang.code)}', // ✅ .tr() тут
+                  title: '${lang.flag}  ${_labelFor(lang.code)}',
                   onTap: () => _changeLanguage(lang.code),
                   icon: isSelected ? Icons.check_rounded : null,
                   iconBackgroundColor:
