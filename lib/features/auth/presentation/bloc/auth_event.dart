@@ -32,12 +32,6 @@ class AuthDeletedAccount extends AuthEvent {
   @override
   List<Object?> get props => [email, password];
 }
-class AuthUpdatedUsername extends AuthEvent {
-  final String userName;
-  AuthUpdatedUsername({required this.userName});
-  @override
-  List<Object?> get props => [userName];
-}
 class AuthChangePasswordRequested extends AuthEvent {
   final String currentPassword;
   final String newPassword;

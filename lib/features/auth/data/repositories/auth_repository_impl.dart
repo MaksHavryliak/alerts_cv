@@ -7,9 +7,9 @@ class AuthRepositoryImpl implements AuthRepository {
   final AuthService _authService;
 
   AuthRepositoryImpl({required AuthService authService})
-      : _authService = authService;
+    : _authService = authService;
 
-  @override 
+  @override
   UserEntity? get currentUser {
     final user = _authService.currentUser;
     if (user == null) return null;
@@ -39,12 +39,35 @@ class AuthRepositoryImpl implements AuthRepository {
     );
     return UserModel.fromFirebaseUser(credential.user!);
   }
+
   @override
   Future<void> signOut() async {
     await _authService.signOut();
   }
+
   @override
   Future<void> resetPassword({required String email}) async {
-    await _authService.resetPassword(email: email); 
+    await _authService.resetPassword(email: email);
+  }
+
+  @override
+  Future<void> resetPasswordFromCurrentPassword({
+    required String currentPassword,
+    required String newPassword,
+    required String email,
+  }) async {
+    await _authService.resetPasswordFromCurrentPassword(
+      currentPassword: currentPassword,
+      newPassword: newPassword,
+      email: email,
+    );
+  }
+
+  @override
+  Future<void> deleteAccount({
+    required String email,
+    required String password,
+  }) async {
+    await _authService.deleteAccount(email: email, password: password);
   }
 }

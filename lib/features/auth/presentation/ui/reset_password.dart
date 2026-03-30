@@ -63,8 +63,6 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
                     mainAxisAlignment: MainAxisAlignment.center,
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Align(alignment: Alignment.topLeft, child: TopBar()),
-                      const SizedBox(height: 10),
                       Center(child: LogoBadge()),
                       const SizedBox(height: 30),
 
@@ -110,6 +108,10 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
                             padding: const EdgeInsets.symmetric(vertical: 16),
                             shape: RoundedRectangleBorder(
                               borderRadius: BorderRadius.circular(12),
+                              side: BorderSide(
+                                color: AppColors.textPrimary.withValues(alpha: 0.8),
+                                width: 1.5,
+                              ),
                             ),
                             elevation: 0,
                           ),
@@ -132,7 +134,7 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
 
                       Center(
                         child: TextButton(
-                          onPressed: () => context.pop(),
+                          onPressed: () => context.goNamed('login'),
                           style: TextButton.styleFrom(
                             foregroundColor: AppColors.textSecondary,
                             padding: const EdgeInsets.symmetric(
@@ -162,8 +164,6 @@ class _ResetPasswordScreenState extends State<ResetPasswordScreen> {
                           ),
                         ),
                       ),
-
-                      const SizedBox(height: 24),
                     ],
                   ),
                 ),

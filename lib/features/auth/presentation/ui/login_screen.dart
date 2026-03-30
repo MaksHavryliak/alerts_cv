@@ -44,7 +44,7 @@ class _LoginScreenState extends State<LoginScreen> {
     return BlocConsumer<AuthBloc, AuthState>(
       listener: (context, state) {
         if (state is AuthAuthenticated) {
-          context.goNamed(ScreenNames.alerts);
+          context.goNamed(ScreenNames.home);
         } else if (state is AuthError) {
           ScaffoldMessenger.of(
             context,
@@ -68,7 +68,6 @@ class _LoginScreenState extends State<LoginScreen> {
                       const SizedBox(height: 10),
                       Center(child: LogoBadge()),
                       const SizedBox(height: 30),
-
                       Text(
                         LocaleKeys.auth_login_title.tr(),
                         style: Theme.of(context).textTheme.headlineMedium
@@ -150,6 +149,10 @@ class _LoginScreenState extends State<LoginScreen> {
                             padding: const EdgeInsets.symmetric(vertical: 16),
                             shape: RoundedRectangleBorder(
                               borderRadius: BorderRadius.circular(12),
+                              side: BorderSide(
+                                color: AppColors.textPrimary.withValues(alpha: 0.8),
+                                width: 1.5,
+                              ),
                             ),
                             elevation: 0,
                           ),

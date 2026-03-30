@@ -8,7 +8,7 @@ class AppTheme {
     useMaterial3: true,
     brightness: Brightness.dark,
 
-    scaffoldBackgroundColor: AppColors.scaffold,
+    scaffoldBackgroundColor: AppColors.surface,
     colorScheme: const ColorScheme.dark(
       primary: AppColors.primary,
       onPrimary: AppColors.textPrimary,
@@ -138,6 +138,18 @@ class AppTheme {
       contentTextStyle: const TextStyle(color: AppColors.textPrimary),
       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
       behavior: SnackBarBehavior.floating,
+    ),
+    bottomNavigationBarTheme: const BottomNavigationBarThemeData(
+      backgroundColor: Color.fromARGB(255, 30, 32, 38),
+      selectedItemColor: AppColors.warning,
+      unselectedItemColor: AppColors.textHint,
+      elevation: 0,
+      type: BottomNavigationBarType.fixed,
+      selectedLabelStyle: TextStyle(fontSize: 11, fontWeight: FontWeight.w600),
+      unselectedLabelStyle: TextStyle(
+        fontSize: 11,
+        fontWeight: FontWeight.w400,
+      ),
     ),
   );
 }

@@ -7,8 +7,8 @@ import 'package:webview_flutter/webview_flutter.dart';
 import '../cubit/map_cubit.dart';
 import '../cubit/map_state.dart';
 
-class DeepStateMapPage extends StatelessWidget {
-  const DeepStateMapPage({super.key});
+class MapPage extends StatelessWidget {
+  const MapPage({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -81,7 +81,7 @@ class _DeepStateMapViewState extends State<_DeepStateMapView> {
               children: [
                 SizedBox(width: 8),
                 Text(
-                  LocaleKeys.map_title.tr(),
+                  LocaleKeys.nav_map.tr(),
                   style: TextStyle(fontWeight: FontWeight.bold),
                 ),
               ],

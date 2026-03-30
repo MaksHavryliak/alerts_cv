@@ -1,4 +1,5 @@
 abstract class ScreenNames {
+  static const String home = 'home';
   static const String alerts = 'alerts';
   static const String news = 'news';
   static const String settings = 'settings';
@@ -9,4 +10,8 @@ abstract class ScreenNames {
   static const String register = 'register';
   static const String map = 'map';
   static const String resetPassword = 'reset-password';
+  static const String user = 'user';
+  static const String password = 'password';
+  static const String deletedAccount = 'deleted-account';
+
 }

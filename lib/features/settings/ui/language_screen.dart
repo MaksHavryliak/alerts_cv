@@ -1,8 +1,9 @@
 import 'package:alerts_cv/core/theme/app_colors.dart';
-import 'package:alerts_cv/features/settings/widgets/feature_card.dart';
+import 'package:alerts_cv/core/widgets/widgets.dart';
 import 'package:alerts_cv/generated/locale_keys.g.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
+
 class _LanguageOption {
   const _LanguageOption({
     required this.code,
@@ -42,22 +43,23 @@ class _LanguageScreenState extends State<LanguageScreen> {
     _    => LocaleKeys.localization_english.tr(),
   };
 
-Future<void> _changeLanguage(String languageCode) async {
-  if (_selectedLanguage == languageCode) return;
+  Future<void> _changeLanguage(String languageCode) async {
+    if (_selectedLanguage == languageCode) return;
 
-  setState(() => _isLoading = true);
+    setState(() => _isLoading = true);
 
-  await context.setLocale(Locale(languageCode));
-  if (!mounted) return;
+    await context.setLocale(Locale(languageCode));
+    if (!mounted) return;
 
-  await Future.delayed(const Duration(milliseconds: 600));
-  if (!mounted) return;
+    await Future.delayed(const Duration(milliseconds: 300));
+    if (!mounted) return;
 
-  setState(() {
-    _selectedLanguage = languageCode;
-    _isLoading = false;
-  });
-}
+    setState(() {
+      _selectedLanguage = languageCode;
+      _isLoading = false;
+    });
+    RestartWidget.restartApp(context);
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -91,9 +93,11 @@ Future<void> _changeLanguage(String languageCode) async {
           ),
         ),
         if (_isLoading)
-          const ColoredBox(
-            color: Colors.black54,
-            child: Center(child: CircularProgressIndicator()),
+          const Positioned.fill(
+            child: ColoredBox(
+              color: Colors.black54,
+              child: Center(child: CircularProgressIndicator()),
+            ),
           ),
       ],
     );

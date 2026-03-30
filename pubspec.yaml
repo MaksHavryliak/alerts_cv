@@ -46,6 +46,8 @@ dependencies:
   flutter_native_splash: ^2.4.7
   firebase_core: ^4.4.0
   firebase_auth: ^6.1.4
+  rive: ^0.14.4
+  cupertino_native: ^0.1.1
 
 dev_dependencies:
   flutter_test:
@@ -73,6 +75,7 @@ flutter:
   assets:
     - secret.env
     - assets/translations/
+    - assets/icons/animated-icons.riv
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images

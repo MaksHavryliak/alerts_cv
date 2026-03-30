@@ -1,7 +1,6 @@
 import 'package:alerts_cv/core/exceptions/auth_exception.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 
-
 class AuthService {
   final FirebaseAuth firebaseAuth = FirebaseAuth.instance;
 
@@ -73,6 +72,42 @@ class AuthService {
   Future<void> resetPassword({required String email}) async {
     try {
       await firebaseAuth.sendPasswordResetEmail(email: email);
+    } on FirebaseAuthException catch (e) {
+      throw _handleFirebaseError(e);
+    }
+  }
+
+  Future<void> resetPasswordFromCurrentPassword({
+    required String currentPassword,
+    required String newPassword,
+    required String email,
+  }) async {
+    try {
+      AuthCredential credential = EmailAuthProvider.credential(
+        email: email,
+        password: currentPassword,
+      );
+      await currentUser!.reauthenticateWithCredential(credential);
+      await currentUser!.updatePassword(newPassword);
+      await firebaseAuth.signOut();
+    } on FirebaseAuthException catch (e) {
+      throw _handleFirebaseError(e);
+    }
+  }
+
+  Future<void> deleteAccount({
+    required String email,
+    required String password,
+  }) async {
+    try {
+      AuthCredential credential = EmailAuthProvider.credential(
+        email: email,
+        password: password,
+      );
+
+      await currentUser!.reauthenticateWithCredential(credential);
+      await currentUser!.delete();
+      await firebaseAuth.signOut();
     } on FirebaseAuthException catch (e) {
       throw _handleFirebaseError(e);
     }

@@ -1,6 +1,6 @@
 import 'package:alerts_cv/core/theme/app_colors.dart';
+import 'package:alerts_cv/core/widgets/widgets.dart';
 import 'package:alerts_cv/features/auth/presentation/bloc/auth_bloc.dart';
-import 'package:alerts_cv/features/settings/widgets/feature_card.dart';
 import 'package:alerts_cv/generated/locale_keys.g.dart';
 import 'package:alerts_cv/router/page_names.dart';
 import 'package:easy_localization/easy_localization.dart';
@@ -13,9 +13,6 @@ class SettingsScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    logaut() {
-      context.read<AuthBloc>().add(AuthSignedOut());
-    }
 
     return Scaffold(
       appBar: AppBar(
@@ -29,7 +26,7 @@ class SettingsScreen extends StatelessWidget {
         backgroundColor: AppColors.surface,
       ),
       body: ListView(
-        padding: const EdgeInsets.all(16),
+        padding: const EdgeInsets.all(10),
         children: [
           FeatureCard(
             title: LocaleKeys.settings_language.tr(),
@@ -39,14 +36,6 @@ class SettingsScreen extends StatelessWidget {
             iconBackgroundColor: AppColors.surface,
           ),
           const SizedBox(height: 16),
-          FeatureCard(
-            title: LocaleKeys.settings_logout.tr(),
-            onTap: () => logaut(),
-            textColor: Colors.red,
-            colorCard: const Color.fromARGB(255, 146, 48, 41),
-            icon: Icons.logout,
-            iconColor: Colors.red,
-          ),
         ],
       ),
     );

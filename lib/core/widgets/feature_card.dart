@@ -14,7 +14,7 @@ class FeatureCard extends StatelessWidget {
     this.trailing,
     super.key,
   })  : textColor = textColor ?? AppColors.textPrimary,
-        colorCard = colorCard ?? AppColors.settingsCardBackground2;
+        colorCard = colorCard ?? const Color.fromARGB(255, 59, 59, 59);
 
   final String title;
   final String? subtitle;
@@ -43,7 +43,7 @@ class FeatureCard extends StatelessWidget {
             gradient: LinearGradient(
               begin: Alignment.topLeft,
               end: Alignment.bottomRight,
-              colors: [AppColors.settingsCardBackground1, colorCard],
+              colors: [const Color.fromARGB(255, 52, 52, 52), colorCard],
               stops: const [0.60, 1.0],
             ),
           ),
@@ -93,7 +93,7 @@ class FeatureCard extends StatelessWidget {
                     ),
                     child: Icon(
                       icon,
-                      size: 16,
+                      size: 20,
                       color: iconColor ?? AppColors.warning, 
                     ),
                   ),

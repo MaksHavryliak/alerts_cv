@@ -11,13 +11,18 @@ class AuthBloc extends Bloc<AuthEvent, AuthState> {
     on<AuthRegistered>(_onAuthRegistered);
     on<AuthSignedOut>(_onAuthSignedOut);
     on<AuthPasswordReset>(_onAuthPasswordReset);
+    on<AuthChangePasswordRequested>(_onAuthChangePasswordRequested);
+    on<AuthDeletedAccount>(_onAuthDeletedAccount);
   }
   Future<void> _onAuthSignIn(AuthSignIn event, Emitter<AuthState> emit) async {
     emit(AuthLoading());
     try {
       await authRepository.signIn(email: event.email, password: event.password);
       emit(
-        AuthAuthenticated(userName: authRepository.currentUser?.userName ?? ''),
+        AuthAuthenticated(
+          userName: authRepository.currentUser?.userName ?? '',
+          email: authRepository.currentUser?.email ?? '',
+        ),
       );
     } catch (e) {
       emit(AuthError(message: e.toString()));
@@ -30,9 +35,15 @@ class AuthBloc extends Bloc<AuthEvent, AuthState> {
   ) async {
     emit(AuthLoading());
     try {
-      await authRepository.register(email: event.email, password: event.password);
+      await authRepository.register(
+        email: event.email,
+        password: event.password,
+      );
       emit(
-        AuthAuthenticated(userName: authRepository.currentUser?.userName ?? ''),
+        AuthAuthenticated(
+          userName: authRepository.currentUser?.userName ?? '',
+          email: authRepository.currentUser?.email ?? '',
+        ),
       );
     } catch (e) {
       emit(AuthError(message: e.toString()));
@@ -54,6 +65,39 @@ class AuthBloc extends Bloc<AuthEvent, AuthState> {
     emit(AuthLoading());
     try {
       await authRepository.resetPassword(email: event.email);
+      emit(AuthUnauthenticated());
+    } catch (e) {
+      emit(AuthError(message: e.toString()));
+    }
+  }
+
+  Future<void> _onAuthChangePasswordRequested(
+    AuthChangePasswordRequested event,
+    Emitter<AuthState> emit,
+  ) async {
+    emit(AuthLoading());
+    try {
+      await authRepository.resetPasswordFromCurrentPassword(
+        currentPassword: event.currentPassword,
+        newPassword: event.newPassword,
+        email: event.email,
+      );
+      emit(AuthUnauthenticated());
+    } catch (e) {
+      emit(AuthError(message: e.toString()));
+    }
+  }
+
+  Future<void> _onAuthDeletedAccount(
+    AuthDeletedAccount event,
+    Emitter<AuthState> emit,
+  ) async {
+    emit(AuthLoading());
+    try {
+      await authRepository.deleteAccount(
+        email: event.email,
+        password: event.password,
+      );
       emit(AuthUnauthenticated());
     } catch (e) {
       emit(AuthError(message: e.toString()));

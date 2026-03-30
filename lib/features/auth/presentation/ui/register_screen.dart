@@ -48,7 +48,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
     return BlocConsumer<AuthBloc, AuthState>(
       listener: (context, state) {
         if (state is AuthAuthenticated) {
-          context.goNamed(ScreenNames.alerts);
+          context.goNamed(ScreenNames.home);
         } else if (state is AuthError) {
           ScaffoldMessenger.of(
             context,
@@ -173,6 +173,12 @@ class _RegisterScreenState extends State<RegisterScreen> {
                             padding: const EdgeInsets.symmetric(vertical: 16),
                             shape: RoundedRectangleBorder(
                               borderRadius: BorderRadius.circular(12),
+                              side: BorderSide(
+                                color: AppColors.textPrimary.withValues(
+                                  alpha: 0.8,
+                                ),
+                                width: 1.5,
+                              ),
                             ),
                             elevation: 0,
                           ),
@@ -222,6 +228,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
                       ),
 
                       const SizedBox(height: 24),
+
                       Center(
                         child: TextButton(
                           onPressed: () => context.goNamed(ScreenNames.login),

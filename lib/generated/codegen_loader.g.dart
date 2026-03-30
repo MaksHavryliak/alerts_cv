@@ -25,7 +25,8 @@ class CodegenLoader extends AssetLoader{
     "alerts": "Alerty",
     "news": "Aktualności",
     "settings": "Ustawienia",
-    "map": "Mapa"
+    "map": "Mapa",
+    "account": "Konto"
   },
   "auth": {
     "login": "Zaloguj się",
@@ -128,7 +129,8 @@ static const Map<String,dynamic> _uk = {
     "alerts": "Тривога",
     "news": "Новини",
     "settings": "Налаштування",
-    "map": "Карта"
+    "map": "Карта",
+    "account": "Акаунт"
   },
   "auth": {
     "login": "Увійти",
@@ -231,7 +233,8 @@ static const Map<String,dynamic> _en = {
     "alerts": "Alerts",
     "news": "News",
     "settings": "Settings",
-    "map": "Map"
+    "map": "Map",
+    "account": "Account"
   },
   "auth": {
     "login": "Sign In",

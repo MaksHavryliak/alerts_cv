@@ -7,7 +7,6 @@ class NewsApiDio implements NewsApiBase {
   final Dio dio;
   NewsApiDio({required this.dio});
 
-
   String get _apiKey => dotenv.dotenv.env['API_KEY'] ?? '';
 
   @override

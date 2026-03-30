@@ -12,7 +12,7 @@ class AlertsScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.scaffold,
+      backgroundColor: AppColors.surface,
       appBar: AppBar(
         title: Text(
           LocaleKeys.alerts_status_of_regions.tr(),

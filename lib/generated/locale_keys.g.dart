@@ -12,6 +12,7 @@ abstract class  LocaleKeys {
   static const nav_news = 'nav.news';
   static const nav_settings = 'nav.settings';
   static const nav_map = 'nav.map';
+  static const nav_account = 'nav.account';
   static const nav = 'nav';
   static const auth_login = 'auth.login';
   static const auth_register = 'auth.register';

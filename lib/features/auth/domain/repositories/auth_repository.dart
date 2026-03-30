@@ -9,4 +9,13 @@ abstract class AuthRepository {
   });
   Future<void> signOut();
   Future<void> resetPassword({required String email});
+  Future<void> resetPasswordFromCurrentPassword({
+    required String currentPassword,
+    required String newPassword,
+    required String email,
+  });
+  Future<void> deleteAccount({
+    required String email,
+    required String password,
+  });
 }

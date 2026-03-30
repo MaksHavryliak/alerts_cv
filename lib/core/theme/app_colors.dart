@@ -2,10 +2,10 @@ import 'package:flutter/material.dart';
 
 class AppColors {
   AppColors._();
-  static const primary      = Color(0xFF2C2C2C);
-  static const primaryLight = Color(0xFF3D3D3D);
+  static const primary      = Color.fromARGB(255, 26, 26, 26);
+  static const primaryLight = Color.fromARGB(255, 42, 42, 42);
 
-  static const scaffold = Color(0xFF454545);
+  static const scaffold = Color.fromARGB(255, 30, 30, 30);
   static const surface  = Color(0xFF1A1A1A);
   static const card     = Color(0xFF242424);
 

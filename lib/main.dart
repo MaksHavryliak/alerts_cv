@@ -18,6 +18,8 @@ void main() async {
   await dotenv.load(fileName: "secret.env");
   await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
   await di.init();
+    final authBloc = di.sl<AuthBloc>(); 
+  final router = createRouter(authBloc);  
 
   runApp(
     EasyLocalization(
@@ -26,14 +28,9 @@ void main() async {
       fallbackLocale: Locale('en'),
       assetLoader: CodegenLoader(),
       child: RestartWidget(
-        child: BlocProvider(
-          create: (context) => di.sl<AuthBloc>(),
-          child: Builder(
-            builder: (context) {
-              final authBloc = context.read<AuthBloc>();
-              return MyApp(router: createRouter(authBloc));
-            },
-          ),
+        child: BlocProvider.value(
+          value: authBloc, 
+          child: MyApp(router: router),
         ),
       ),
     ),

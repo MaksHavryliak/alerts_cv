@@ -3,7 +3,7 @@ import 'package:alerts_cv/features/map/domain/entities/map_url_entity.dart';
 import 'package:alerts_cv/features/map/domain/repositories/map_repository.dart';
 
 class MapRepositoryImpl implements MapRepository {
-    static const _mapUrl = 'https://deepstatemap.live/';
+    static const _mapUrl = 'https://alerts.in.ua/';
   @override
   MapUrlEntity getMapUrl() => MapUrlModel(url: _mapUrl);
 }

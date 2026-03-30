@@ -9,7 +9,9 @@
         "alerts": "Alerts",
         "news": "News",
         "settings": "Settings",
-        "map": "Map"
+        "map": "Map",
+        "account" : "Account"
+
     },
     "auth": {
         "login": "Sign In",
